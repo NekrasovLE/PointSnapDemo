@@ -1,0 +1,34 @@
+# Unreal Engine generated folders
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Build/
+/.vs/
+/.idea/
+/.vscode/
+
+# Plugins (Private commercial plugin source)
+/Plugins/
+
+# Subagents, raw art, video captures, logs & release archives
+/.agents/
+/Art/
+/video/
+*.log
+*.zip
+
+# IDE / Solution files
+*.xcworkspace
+*.xcodeproj
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Markdown files (ignore all except repository README.md)
+*.md
+!README.md
+!readme.md
